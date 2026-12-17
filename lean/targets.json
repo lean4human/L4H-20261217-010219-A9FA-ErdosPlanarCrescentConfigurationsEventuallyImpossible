@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010219-A9FA-ErdosPlanarCrescentConfigurationsEventuallyImpossible",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dd9a859789745db052f9a114adbf1487cb69fd8b8cb43674b13aead3e40ece99",
+      "source": {
+        "revision": "9690ba4278d57a4cb59f6c5f6c55faf186482ba5",
+        "path": "README.md",
+        "sha256": "eb9f6739671f0327b895a0aa4d6e09c0d6b4d98cc95db6229a9e3f037d3ef72e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 1, printed p. 167, paragraph beginning “I feel that (1) holds,” and its continuation on p. 168. The general-position conditions are given at the start of the section.",
+        "prior_credit": "Paul Erdős posed the conjecture. He credits Ilona Palásti and Andy Liu with seven-point examples. In the same paragraph he gives an eventual lower bound on the number of distinct distances as a sufficient condition."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exists an integer threshold $N\\ge 0$ such that for every integer $n>N$, there is no set $P$ of $n$ points in the Euclidean plane $\\mathbb{R}^2$ satisfying the assumptions that determines exactly $n-1$ distinct distances and has one distance of each multiplicity $1,2,\\ldots,n-1$.",
+          "title": "Erdős’s eventual nonexistence conjecture for planar crescent configurations",
+          "value": "A proof gives a uniform upper bound on the sizes of planar crescent configurations. A disproof gives such configurations of arbitrarily large size."
+        },
+        "zh": {
+          "statement": "存在一个整数阈值 $N\\ge 0$，使得对每个整数 $n>N$，欧氏平面 $\\mathbb{R}^2$ 中都不存在满足下列条件的 $n$ 点集 $P$，使它恰好确定 $n-1$ 种不同距离，且重数 $1,2,\\ldots,n-1$ 各对应一种距离。",
+          "title": "埃尔德什关于充分大点数下平面新月构型不存在的猜想",
+          "value": "证明可给出平面新月构型可行点数的统一上界。否证则表明可行点数可以任意大。"
+        }
+      }
+    }
+  }
 }
